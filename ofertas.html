@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas Especiales - Dulce Lectura</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="decorative-circle circle-1"></div>
+    <div class="decorative-circle circle-2"></div>
+
+    <!-- Header con navegación -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-book-open"></i> Dulce Lectura
+            </a>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                     <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="libros.html"><i class="fas fa-book"></i> Libros</a></li>
+                    <li><a href="ofertas.html"><i class="fas fa-gift"></i> Ofertas</a></li>
+                     <li><a href="categorias.html"><i class="fas fa-gift"></i>Categorias</a></li>
+                    <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+                </ul>
+            </nav>
+            <div class="overlay" id="overlay"></div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li class="separator"><i class="fas fa-chevron-right"></i></li>
+                <li>Ofertas Especiales</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section para Ofertas -->
+    <section class="offers-hero">
+        <div class="container offers-hero-content">
+            <h1>¡Ofertas Especiales!</h1>
+            <p>Aprovecha nuestros descuentos exclusivos en libros seleccionados. Precios especiales por tiempo limitado.</p>
+            
+            <div class="countdown">
+                <div class="countdown-text">La oferta termina en:</div>
+                <div class="countdown-timer">
+                    <div class="countdown-unit">
+                        <span class="countdown-value" id="days">02</span>
+                        <span class="countdown-label">Días</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span class="countdown-value" id="hours">12</span>
+                        <span class="countdown-label">Horas</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span class="countdown-value" id="minutes">45</span>
+                        <span class="countdown-label">Minutos</span>
+                    </div>
+                    <div class="countdown-unit">
+                        <span class="countdown-value" id="seconds">30</span>
+                        <span class="countdown-label">Segundos</span>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#ofertas" class="btn"><i class="fas fa-arrow-down"></i> Ver Ofertas</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- Sección de ofertas -->
+        <section class="offers-section" id="ofertas">
+            <h2 class="section-title">Libros en Oferta</h2>
+            
+            <div class="sale-banner">
+                <i class="fas fa-tag"></i> Hasta 50% de descuento en libros seleccionados
+            </div>
+            
+            <div class="books-grid">
+                <!-- Libro 1 -->
+                <article class="book-card">
+                    <div class="sale-badge">-30%</div>
+                    <div class="book-image">
+                        <img src="assets/img/principito.jpg" alt="El Principito">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">El Principito</h3>
+                        <p class="book-author">Antoine de Saint-Exupéry</p>
+                        <div class="book-price-container">
+                            <span class="book-original-price">$18.900</span>
+                            <span class="book-sale-price">$12.900</span>
+                            <span class="book-discount">30% OFF</span>
+                        </div>
+                        <div class="book-actions">
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro 2 -->
+                <article class="book-card">
+                    <div class="sale-badge">-25%</div>
+                    <div class="book-image">
+                        <img src="assets/img/mujercitas.jpg" alt="Mujercitas">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Mujercitas</h3>
+                        <p class="book-author">Louisa May Alcott</p>
+                        <div class="book-price-container">
+                            <span class="book-original-price">$22.000</span>
+                            <span class="book-sale-price">$16.500</span>
+                            <span class="book-discount">25% OFF</span>
+                        </div>
+                        <div class="book-actions">
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro 3 -->
+                <article class="book-card">
+                    <div class="sale-badge">-40%</div>
+                    <div class="book-image">
+                        <img src="assets/img/harry.jpg" alt="Harry Potter y la Piedra Filosofal">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Harry Potter y la Piedra Filosofal</h3>
+                        <p class="book-author">J.K. Rowling</p>
+                        <div class="book-price-container">
+                            <span class="book-original-price">$28.700</span>
+                            <span class="book-sale-price">$17.200</span>
+                            <span class="book-discount">40% OFF</span>
+                        </div>
+                        <div class="book-actions">
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro 4 -->
+                <article class="book-card">
+                    <div class="sale-badge">-35%</div>
+                    <div class="book-image">
+                        <img src="assets/img/jardin.jpg" alt="El Jardín Secreto">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">El Jardín Secreto</h3>
+                        <p class="book-author">Frances Hodgson Burnett</p>
+                        <div class="book-price-container">
+                            <span class="book-original-price">$22.900</span>
+                            <span class="book-sale-price">$14.900</span>
+                            <span class="book-discount">35% OFF</span>
+                        </div>
+                        <div class="book-actions">
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro 5 -->
+                <article class="book-card">
+                    <div class="sale-badge">-50%</div>
+                    <div class="book-image">
+                        <img src="assets/img/orgullo.jpg" alt="Orgullo y Prejuicio">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Orgullo y Prejuicio</h3>
+                        <p class="book-author">Jane Austen</p>
+                        <div class="book-price-container">
+                            <span class="book-original-price">$31.600</span>
+                            <span class="book-sale-price">$15.800</span>
+                            <span class="book-discount">50% OFF</span>
+                        </div>
+                        <div class="book-actions">
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro 6 -->
+                <article class="book-card">
+                    <div class="sale-badge">-20%</div>
+                    <div class="book-image">
+                        <img src="assets/img/1984.jpg" alt="1984">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">1984</h3>
+                        <p class="book-author">George Orwell</p>
+                        <div class="book-price-container">
+                            <span class="book-original-price">$16.900</span>
+                            <span class="book-sale-price">$13.500</span>
+                            <span class="book-discount">20% OFF</span>
+                        </div>
+                        <div class="book-actions">
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro 7 -->
+                <article class="book-card">
+                    <div class="sale-badge">-30%</div>
+                    <div class="book-image">
+                        <img src="assets/img/cienaños.jpg" alt="Cien Años de Soledad">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Cien Años de Soledad</h3>
+                        <p class="book-author">Gabriel García Márquez</p>
+                        <div class="book-price-container">
+                            <span class="book-original-price">$27.000</span>
+                            <span class="book-sale-price">$18.900</span>
+                            <span class="book-discount">30% OFF</span>
+                        </div>
+                        <div class="book-actions">
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro 8 -->
+                <article class="book-card">
+                    <div class="sale-badge">-25%</div>
+                    <div class="book-image">
+                        <img src="assets/img/elgran.jpg" alt="El Gran Gatsby">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">El Gran Gatsby</h3>
+                        <p class="book-author">F. Scott Fitzgerald</p>
+                        <div class="book-price-container">
+                            <span class="book-original-price">$19.000</span>
+                            <span class="book-sale-price">$14.200</span>
+                            <span class="book-discount">25% OFF</span>
+                        </div>
+                        <div class="book-actions">
+                          <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de promociones especiales -->
+        <section class="promotions">
+            <h2 class="section-title">Promociones Especiales</h2>
+            
+            <div class="promotions-grid">
+                <!-- Promoción 1 -->
+                <article class="promotion-card">
+                    <div class="promotion-image">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="Promoción 2x1">
+                    </div>
+                    <div class="promotion-info">
+                        <h3 class="promotion-title">2x1 en Literatura Clásica</h3>
+                        <p class="promotion-description">Lleva 2 libros al precio de 1 en toda nuestra selección de literatura clásica. Válido hasta agotar stock.</p>
+                        <a href="#" class="btn"><i class="fas fa-tag"></i> Aplicar Promoción</a>
+                    </div>
+                </article>
+
+                <!-- Promoción 2 -->
+                <article class="promotion-card">
+                    <div class="promotion-image">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="Promoción Envío Gratis">
+                    </div>
+                    <div class="promotion-info">
+                        <h3 class="promotion-title">Envío Gratis</h3>
+                        <p class="promotion-description">Envío gratis en compras superiores a $30.000. Aplica para todo Chile continental.</p>
+                        <a href="#" class="btn"><i class="fas fa-truck"></i> Ver Detalles</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Dulce Lectura</h3>
+                    <p>Haciendo que cada lectura sea una experiencia adorable desde 2025.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-heart"></i> Sobre nosotros</a></li>
+                        <li><a href="#"><i class="fas fa-question-circle"></i> Preguntas frecuentes</a></li>
+                        <li><a href="#"><i class="fas fa-file-alt"></i> Términos y condiciones</a></li>
+                        <li><a href="#"><i class="fas fa-shield-alt"></i> Política de privacidad</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Categorías</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-book"></i> Literatura Infantil</a></li>
+                        <li><a href="#"><i class="fas fa-heart"></i> Romance</a></li>
+                        <li><a href="#"><i class="fas fa-child"></i> Juvenil</a></li>
+                        <li><a href="#"><i class="fas fa-magic"></i> Fantasía</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle de los Sueños 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> +56 9 1234 5678</p>
+                    <p><i class="fas fa-envelope"></i> hola@dulcelectura.cl</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Dulce Lectura. Hecho con <i class="fas fa-heart"></i> para lectores.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

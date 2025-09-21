@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorías - Dulce Lectura</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="decorative-circle circle-1"></div>
+    <div class="decorative-circle circle-2"></div>
+
+    <!-- Header con navegación -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-book-open"></i> Dulce Lectura
+            </a>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                 <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="libros.html"><i class="fas fa-book"></i> Libros</a></li>
+                    <li><a href="ofertas.html"><i class="fas fa-gift"></i> Ofertas</a></li>
+                     <li><a href="categorias.html"><i class="fas fa-gift"></i>Categorias</a></li>
+                    <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="overlay" id="overlay"></div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li class="separator"><i class="fas fa-chevron-right"></i></li>
+                <li>Categorías</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section para Categorías -->
+    <section class="categories-hero">
+        <div class="container categories-hero-content">
+            <h1>Explora Nuestras Categorías</h1>
+            <p>Descubre libros organizados por géneros y temas. Encuentra tu próxima lectura favorita en nuestra cuidadosamente seleccionada colección.</p>
+            <a href="libros.html" class="btn"><i class="fas fa-book"></i> Ver Todos los Libros</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- Sección de categorías -->
+        <section class="categories-section">
+            <h2 class="section-title">Todas las Categorías</h2>
+            <div class="categories-grid">
+                <!-- Categoría 1 -->
+                <article class="category-card">
+                    <div class="category-image">
+                        <span class="category-count">42 libros</span>
+                        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Literatura Infantil">
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-name">Literatura Infantil</h3>
+                        <p class="category-description">Libros llenos de magia, aventuras y enseñanzas para los más pequeños. Historias que fomentan la imaginación y el amor por la lectura desde temprana edad.</p>
+                        <a href="libros.html?categoria=infantil" class="category-link">
+                            Explorar categoría <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Categoría 2 -->
+                <article class="category-card">
+                    <div class="category-image">
+                        <span class="category-count">35 libros</span>
+                        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Romance">
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-name">Romance</h3>
+                        <p class="category-description">Historias de amor, pasión y relaciones que conquistan corazones. Desde dramas intensos hasta comedias románticas llenas de diversión.</p>
+                        <a href="libros.html?categoria=romance" class="category-link">
+                            Explorar categoría <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Categoría 3 -->
+                <article class="category-card">
+                    <div class="category-image">
+                        <span class="category-count">28 libros</span>
+                        <img src="https://images.unsplash.com/photo-1518638150340-f706e86654de?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Misterio">
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-name">Misterio</h3>
+                        <p class="category-description">Intrigas, suspenso y casos por resolver. Sumérgete en historias llenas de secretos, pistas y giros inesperados que te mantendrán en vilo hasta la última página.</p>
+                        <a href="libros.html?categoria=misterio" class="category-link">
+                            Explorar categoría <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Categoría 4 -->
+                <article class="category-card">
+                    <div class="category-image">
+                        <span class="category-count">38 libros</span>
+                        <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Fantasía">
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-name">Fantasía</h3>
+                        <p class="category-description">Mundos mágicos, criaturas extraordinarias y aventuras épicas. Déjate llevar por historias que desafían la realidad y expanden los límites de la imaginación.</p>
+                        <a href="libros.html?categoria=fantasia" class="category-link">
+                            Explorar categoría <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Categoría 5 -->
+                <article class="category-card">
+                    <div class="category-image">
+                        <span class="category-count">25 libros</span>
+                        <img src="https://images.unsplash.com/photo-1588653818220-4d6e7adf679f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Ciencia Ficción">
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-name">Ciencia Ficción</h3>
+                        <p class="category-description">Explora futuros distópicos, viajes interestelares y avances tecnológicos. Historias que especulan sobre el mañana y nuestro lugar en el universo.</p>
+                        <a href="libros.html?categoria=ciencia-ficcion" class="category-link">
+                            Explorar categoría <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Categoría 6 -->
+                <article class="category-card">
+                    <div class="category-image">
+                        <span class="category-count">31 libros</span>
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Autoayuda">
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-name">Autoayuda</h3>
+                        <p class="category-description">Libros para el crecimiento personal, desarrollo de habilidades y bienestar mental. Encuentra herramientas para mejorar tu vida y alcanzar tus metas.</p>
+                        <a href="libros.html?categoria=autoayuda" class="category-link">
+                            Explorar categoría <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de libros destacados por categoría -->
+        <section class="featured-books">
+            <h2 class="section-title">Libros Destacados por Categoría</h2>
+            <div class="books-grid">
+                <!-- Libro destacado 1 -->
+                <article class="book-card">
+                    <div class="book-image">
+                        <img src="assets/img/principito.jpg
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        " alt="El Principito">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">El Principito</h3>
+                        <p class="book-author">Antoine de Saint-Exupéry</p>
+                        <p class="book-price">$12.900</p>
+                        <div class="book-actions">
+                            <a href="#" class="btn btn-small"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn btn-small"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro destacado 2 -->
+                <article class="book-card">
+                    <div class="book-image">
+                        <img src="assets/img/mujercitas.jpg" alt="Mujercitas">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Mujercitas</h3>
+                        <p class="book-author">Louisa May Alcott</p>
+                        <p class="book-price">$16.500</p>
+                        <div class="book-actions">
+                            <a href="#" class="btn btn-small"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn btn-small"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro destacado 3 -->
+                <article class="book-card">
+                    <div class="book-image">
+                        <img src="assets/img/harry.jpg" alt="Harry Potter">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Harry Potter</h3>
+                        <p class="book-author">J.K. Rowling</p>
+                        <p class="book-price">$17.200</p>
+                        <div class="book-actions">
+                            <a href="#" class="btn btn-small"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn btn-small"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Libro destacado 4 -->
+                <article class="book-card">
+                    <div class="book-image">
+                        <img src="assets/img/jardin.jpg" alt="El Jardín Secreto">
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">El Jardín Secreto</h3>
+                        <p class="book-author">Frances Hodgson Burnett</p>
+                        <p class="book-price">$14.900</p>
+                        <div class="book-actions">
+                            <a href="#" class="btn btn-small"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                            <a href="#" class="btn btn-small"><i class="fas fa-heart"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Dulce Lectura</h3>
+                    <p>Haciendo que cada lectura sea una experiencia adorable desde 2025.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-heart"></i> Sobre nosotros</a></li>
+                        <li><a href="#"><i class="fas fa-question-circle"></i> Preguntas frecuentes</a></li>
+                        <li><a href="#"><i class="fas fa-file-alt"></i> Términos y condiciones</a></li>
+                        <li><a href="#"><i class="fas fa-shield-alt"></i> Política de privacidad</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Categorías</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-book"></i> Literatura Infantil</a></li>
+                        <li><a href="#"><i class="fas fa-heart"></i> Romance</a></li>
+                        <li><a href="#"><i class="fas fa-child"></i> Juvenil</a></li>
+                        <li><a href="#"><i class="fas fa-magic"></i> Fantasía</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle de los Sueños 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> +56 9 1234 5678</p>
+                    <p><i class="fas fa-envelope"></i> hola@dulcelectura.cl</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Dulce Lectura. Hecho con <i class="fas fa-heart"></i> para lectores.</p>
+            </div>
+        </div>
+    </footer>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

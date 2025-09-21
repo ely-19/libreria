@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Dulce Lectura</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="decorative-circle circle-1"></div>
+    <div class="decorative-circle circle-2"></div>
+
+    <!-- Header con navegación -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-book-open"></i> Dulce Lectura
+            </a>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="libros.html"><i class="fas fa-book"></i> Libros</a></li>
+                    <li><a href="ofertas.html"><i class="fas fa-gift"></i> Ofertas</a></li>
+                     <li><a href="categorias.html"><i class="fas fa-gift"></i>Categorias</a></li>
+                    <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+                </ul>
+            </nav>
+            <div class="overlay" id="overlay"></div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li class="separator"><i class="fas fa-chevron-right"></i></li>
+                <li>Contacto</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section para Contacto -->
+    <section class="contact-hero">
+        <div class="container contact-hero-content">
+            <h1>Contáctanos</h1>
+            <p>Estamos aquí para ayudarte. Escríbenos y te responderemos lo antes posible.</p>
+            <a href="#formulario" class="btn"><i class="fas fa-envelope"></i> Enviar Mensaje</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- Sección de contacto -->
+        <section class="contact-section">
+            <h2 class="section-title">¿Cómo podemos ayudarte?</h2>
+            
+            <div class="contact-container">
+                <!-- Información de contacto -->
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <p>No dudes en contactarnos para cualquier consulta sobre nuestros libros, pedidos o eventos. Estamos aquí para ayudarte.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Dirección</h4>
+                                <p>Calle de los Sueños 123, Ciudad</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>+56 9 1234 5678</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>hola@dulcelectura.cl</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horario de Atención</h4>
+                                <p>Lunes a Viernes: 9:00 - 19:00<br>Sábados: 10:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-contact">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Formulario de contacto -->
+                <div class="contact-form" id="formulario">
+                    <h3>Envíanos un Mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Teléfono (opcional)</label>
+                            <input type="tel" id="phone" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <select id="subject" class="form-control" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="consulta">Consulta general</option>
+                                <option value="pedido">Estado de pedido</option>
+                                <option value="devolucion">Devolución o cambio</option>
+                                <option value="evento">Información sobre eventos</option>
+                                <option value="sugerencia">Sugerencia o reclamo</option>
+                                <option value="otros">Otros</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn">
+                                <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Mapa -->
+        <section class="map-section">
+            <h2 class="section-title">Nuestra Ubicación</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3329.891234016382!2d-70.6505079242752!3d-33.4330809736695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c5a0b7c2b8a5%3A0x7f0c4f2c1e4f4b4f!2sPlaza%20de%20Armas%2C%20Santiago%2C%20Regi%C3%B3n%20Metropolitana!5e0!3m2!1ses-419!2scl!4v1695229876545!5m2!1ses-419!2scl" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+        
+        <!-- Preguntas Frecuentes -->
+        <section class="faq-section">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Cómo realizo un pedido?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Puedes realizar tu pedido directamente a través de nuestra página web seleccionando los libros que deseas y completando el proceso de compra. También puedes contactarnos por WhatsApp o teléfono para realizar pedidos personalizados.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Cuáles son los métodos de pago disponibles?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Aceptamos tarjetas de crédito y débito (Visa, MasterCard, American Express), transferencias bancarias, y pagos en efectivo al momento de la entrega (solo en Santiago).</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Realizan envíos a regiones?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, realizamos envíos a todo Chile a través de Starken y Chilexpress. El costo de envío varía según la ubicación y el peso del pedido. Para compras superiores a $30.000 el envío es gratuito en todo el país.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Puedo devolver o cambiar un libro?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Aceptamos devoluciones y cambios dentro de los 10 días posteriores a la recepción del producto, siempre que el libro se encuentre en perfecto estado y en su empaque original. No aceptamos devoluciones de libros digitales o audiolibros una vez descargados.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Organizan eventos literarios?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, regularmente organizamos clubes de lectura, presentaciones de libros y firmas de autores. Suscríbete a nuestro newsletter o sigue nuestras redes sociales para mantenerte informado sobre próximos eventos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Dulce Lectura</h3>
+                    <p>Haciendo que cada lectura sea una experiencia adorable desde 2025.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-heart"></i> Sobre nosotros</a></li>
+                        <li><a href="#"><i class="fas fa-question-circle"></i> Preguntas frecuentes</a></li>
+                        <li><a href="#"><i class="fas fa-file-alt"></i> Términos y condiciones</a></li>
+                        <li><a href="#"><i class="fas fa-shield-alt"></i> Política de privacidad</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Categorías</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-book"></i> Literatura Infantil</a></li>
+                        <li><a href="#"><i class="fas fa-heart"></i> Romance</a></li>
+                        <li><a href="#"><i class="fas fa-child"></i> Juvenil</a></li>
+                        <li><a href="#"><i class="fas fa-magic"></i> Fantasía</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle de los Sueños 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> +56 9 1234 5678</p>
+                    <p><i class="fas fa-envelope"></i> hola@dulcelectura.cl</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Dulce Lectura. Hecho con <i class="fas fa-heart"></i> para lectores.</p>
+            </div>
+        </div>
+    </footer>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>

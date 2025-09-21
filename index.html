@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librería Dulce Lectura - Libros Adorables</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="decorative-circle circle-1"></div>
+    <div class="decorative-circle circle-2"></div>
+
+    <!-- Header con navegación -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-book-open"></i> Dulce Lectura
+            </a>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="libros.html"><i class="fas fa-book"></i> Libros</a></li>
+                    <li><a href="ofertas.html"><i class="fas fa-gift"></i> Ofertas</a></li>
+                     <li><a href="categorias.html"><i class="fas fa-gift"></i>Categorias</a></li>
+                    <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="overlay" id="overlay"></div>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Descubre mundos mágicos entre páginas</h1>
+            <p>Encuentra tus próximas lecturas favoritas en nuestra colección de libros adorablemente seleccionados.</p>
+            <a href="categorias.html" class="btn"><i class="fas fa-search"></i> Explorar Catálogo</a>
+        </div>
+    </section>
+
+    <main>
+        <!-- Sección de libros destacados -->
+        <section class="featured-books">
+            <div class="container">
+                <h2 class="section-title">Libros Destacados</h2>
+                <div class="books-grid">
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="assets/img/jardin.jpg" alt="El Jardín Secreto">
+                        </div>
+                        <div class="book-info">
+                            <h3 class="book-title">El Jardín Secreto</h3>
+                            <p class="book-author">Frances Hodgson Burnett</p>
+                            <p class="book-price">$14.900</p>
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="assets/img/mujercitas.jpg" alt="Mujercitas">
+                        </div>
+                        <div class="book-info">
+                            <h3 class="book-title">Mujercitas</h3>
+                            <p class="book-author">Louisa May Alcott</p>
+                            <p class="book-price">$16.500</p>
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="assets/img/principito.jpg" alt="El Principito">
+                        </div>
+                        <div class="book-info">
+                            <h3 class="book-title">El Principito</h3>
+                            <p class="book-author">Antoine de Saint-Exupéry</p>
+                            <p class="book-price">$12.900</p>
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                        </div>
+                    </article>
+
+                    <article class="book-card">
+                        <div class="book-image">
+                            <img src="assets/img/harry.jpg" alt="Harry Potter">
+                        </div>
+                        <div class="book-info">
+                            <h3 class="book-title">Harry Potter</h3>
+                            <p class="book-author">J.K. Rowling</p>
+                            <p class="book-price">$17.200</p>
+                            <a href="#" class="btn"><i class="fas fa-shopping-cart"></i> Comprar</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de categorías -->
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title">Categorías</h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">📚</div>
+                        <h3>Literatura Infantil</h3>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">💕</div>
+                        <h3>Romance</h3>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">🔍</div>
+                        <h3>Misterio</h3>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-icon">🌈</div>
+                        <h3>Fantasía</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de testimonios -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">Lo que dicen nuestros lectores</h2>
+                <div class="testimonials-container">
+                    <div class="testimonial">
+                        <p class="testimonial-text">La experiencia de compra fue maravillosa. El libro llegó con un empaque adorable y una nota personalizada. Definitivamente volveré a comprar aquí.</p>
+                        <p class="testimonial-author">María González</p>
+                    </div>
+
+                    <div class="testimonial">
+                        <p class="testimonial-text">Me encanta la selección de libros infantiles. A mi hija le fascinan las ilustraciones y las historias. La calidad de los libros es excelente.</p>
+                        <p class="testimonial-author">Carlos Mendoza</p>
+                    </div>
+
+                    <div class="testimonial">
+                        <p class="testimonial-text">Siempre encuentran las novedades que busco. Mi librería favorita sin duda. El envío es rápido y el packaging muy cuidado.</p>
+                        <p class="testimonial-author">Ana López</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Dulce Lectura</h3>
+                    <p>Haciendo que cada lectura sea una experiencia adorable desde 2025.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-heart"></i> Sobre nosotros</a></li>
+                        <li><a href="#"><i class="fas fa-question-circle"></i> Preguntas frecuentes</a></li>
+                        <li><a href="#"><i class="fas fa-file-alt"></i> Términos y condiciones</a></li>
+                        <li><a href="#"><i class="fas fa-shield-alt"></i> Política de privacidad</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Categorías</h3>
+                    <ul class="footer-links">
+                        <li><a href="categorias.html"><i class="fas fa-book"></i> Literatura Infantil</a></li>
+                        <li><a href="categorias.html"><i class="fas fa-heart"></i> Romance</a></li>
+                        <li><a href="categorias.html"><i class="fas fa-child"></i> Juvenil</a></li>
+                        <li><a href="categorias.html"><i class="fas fa-magic"></i> Fantasía</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle de los Sueños 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> +56 9 1234 5678</p>
+                    <p><i class="fas fa-envelope"></i> hola@dulcelectura.cl</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Dulce Lectura. Hecho con <i class="fas fa-heart"></i> para lectores.</p>
+            </div>
+        </div>
+    </footer>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>  
